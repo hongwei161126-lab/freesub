@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - xiaohe
   type: vless
-  server: 154.197.64.252
-  port: 443
-  uuid: a299e0aa-1613-476b-b488-8ee8337d9ae1
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.voxili9688.workers.dev
-  network: ws
-  ws-opts:
-    path: /HGCmKaXbRNqpZqMv
-    headers:
-      Host: worker3.voxili9688.workers.dev
-- name: 🇸🇨 SC 02 - xiaohe
-  type: vless
   server: 45.145.56.45
   port: 443
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
@@ -33,13 +19,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇨 SC 01 - xiaohe
-  - 🇸🇨 SC 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 SC 01 - xiaohe
-  - 🇸🇨 SC 02 - xiaohe
 rules:
 - MATCH,PROXIES
